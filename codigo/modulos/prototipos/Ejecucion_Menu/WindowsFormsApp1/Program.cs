@@ -10,13 +10,16 @@ namespace WindowsFormsApp1
     {
         /// <summary>
         /// Punto de entrada principal para la aplicación.
-        /// </summary>
+        /// </summary>}
+        
         [STAThread]
         static void Main()
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new CapaVista_Menu.MenuGeneral());
+
+            
         }
     }
 }

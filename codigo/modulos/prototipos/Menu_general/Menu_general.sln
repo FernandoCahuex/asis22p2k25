@@ -12,21 +12,35 @@ EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
 		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{D221240F-A2D2-4F28-B37D-E84AA71180CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{D221240F-A2D2-4F28-B37D-E84AA71180CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D221240F-A2D2-4F28-B37D-E84AA71180CD}.Debug|x86.ActiveCfg = Debug|x86
+		{D221240F-A2D2-4F28-B37D-E84AA71180CD}.Debug|x86.Build.0 = Debug|x86
 		{D221240F-A2D2-4F28-B37D-E84AA71180CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D221240F-A2D2-4F28-B37D-E84AA71180CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D221240F-A2D2-4F28-B37D-E84AA71180CD}.Release|x86.ActiveCfg = Release|x86
+		{D221240F-A2D2-4F28-B37D-E84AA71180CD}.Release|x86.Build.0 = Release|x86
 		{4BDBEAF4-691F-42D1-9A22-C1ECAA0683FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{4BDBEAF4-691F-42D1-9A22-C1ECAA0683FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4BDBEAF4-691F-42D1-9A22-C1ECAA0683FA}.Debug|x86.ActiveCfg = Debug|x86
+		{4BDBEAF4-691F-42D1-9A22-C1ECAA0683FA}.Debug|x86.Build.0 = Debug|x86
 		{4BDBEAF4-691F-42D1-9A22-C1ECAA0683FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4BDBEAF4-691F-42D1-9A22-C1ECAA0683FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4BDBEAF4-691F-42D1-9A22-C1ECAA0683FA}.Release|x86.ActiveCfg = Release|x86
+		{4BDBEAF4-691F-42D1-9A22-C1ECAA0683FA}.Release|x86.Build.0 = Release|x86
 		{567EB2A5-73E2-42CA-B72A-03C41E9FAC42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{567EB2A5-73E2-42CA-B72A-03C41E9FAC42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{567EB2A5-73E2-42CA-B72A-03C41E9FAC42}.Debug|x86.ActiveCfg = Debug|x86
+		{567EB2A5-73E2-42CA-B72A-03C41E9FAC42}.Debug|x86.Build.0 = Debug|x86
 		{567EB2A5-73E2-42CA-B72A-03C41E9FAC42}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{567EB2A5-73E2-42CA-B72A-03C41E9FAC42}.Release|Any CPU.Build.0 = Release|Any CPU
+		{567EB2A5-73E2-42CA-B72A-03C41E9FAC42}.Release|x86.ActiveCfg = Release|x86
+		{567EB2A5-73E2-42CA-B72A-03C41E9FAC42}.Release|x86.Build.0 = Release|x86
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

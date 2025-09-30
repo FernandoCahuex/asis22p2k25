@@ -11,7 +11,23 @@ namespace CapaModelo_Seguridad
 {
     public class Sentencias
     {
+        //parametros para navegador
+            Capa_Controlador_Navegador.Cls_ConfiguracionDataGridView config = new Capa_Controlador_Navegador.Cls_ConfiguracionDataGridView
+            {
+                Ancho = 1100,
+                Alto = 200,
+                ColorFondo = Color.White,
+                TipoScrollBars = ScrollBars.Both,
+                Nombre = "pdep"
+            };
+            string[] columnas = { "pdep", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p" };
 
+
+            //navegador1.IPkId_Aplicacion = id_aplicacion;
+            navegador1.configurarDataGridView(config);
+            navegador1.SNombreTabla = columnas[0];
+            navegador1.SAlias = columnas;
+            navegador1.mostrarDatos();
         Conexion con = new Conexion();
 
         public DataTable EjecutarConsulta(string sSql)
